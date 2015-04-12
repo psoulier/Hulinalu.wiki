@@ -1,0 +1,8 @@
+## Getting Started
+Hulinalu is easy to use and works like most search engines. From the [main page](http://www.hulinalu.com) - just type something into the search box and a list of matching results will be provided. Each result listed provides a brief description of the beach if available, a small map of where the beach is located, an image (if available), and a set of icons giving a quick view of information about the beach.
+
+## Location Page
+Selecting a link will take you to a location page that provides additional information about features and conditions. The page is updated automatically with the most recent information available. Assuming updates are being provided by other people at the beach, you'll be able to see if it's crowded, if there's any space left in the parking lot, and various other bits of information that can help you decide where you want to go.
+
+## Providing Updates
+You can update information on the location. The information that you can update depends depends where you are. If you're physically located at the beach, you can update anything. If you're elsewhere, updates are limited to things of that don't change that frequently. For example, if you're at home looking at beaches, you can update the "Lifeguarded" feature if you recall seeing lifeguards the last time you were at that particular beach. Each feature and condition has a simple scale or yes/no selection. The solid dot represents the current state that has been determined from other user updates. When you update a feature/condition, your selection will be sent to Hulinalu and incorporated into the overall status for other users to see.
