@@ -1,6 +1,13 @@
 ## Getting Started
 Hulinalu is easy to use and works like most search engines. From the [main page](http://www.hulinalu.com) - just type something into the search box and a list of matching results will be provided. Each result listed provides a brief description of the beach if available, a small map of where the beach is located, an image (if available), and a set of icons giving a quick view of information about the beach.
 
+## Results Page
+After searching for something, a list of matching results will be display. Each result will look something like the following:
+
+![](/doc/images/search-result.png)
+
+A summary of features for the location is provided for each beach as a list of icons. The meaning of each icon can be found [here](http://www.hulinalu.com/helpIcons). To get more information about a beach, simply click the name. 
+
 ## Location Page
 Selecting a link will take you to a location page that provides additional information about features and conditions. The page is updated automatically with the most recent information available. Assuming updates are being provided by other people at the beach, you'll be able to see if it's crowded, if there's any space left in the parking lot, and various other bits of information that can help you decide where you want to go.
 
