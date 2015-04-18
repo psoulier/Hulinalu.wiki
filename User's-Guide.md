@@ -10,7 +10,7 @@ After searching for something, a list of matching results will be display. Each 
 
 ![](https://raw.github.com/psoulier/Hulinalu/master/doc/images/search-result.png)
 
-A summary of features for the location is provided for each beach as a list of icons. The meaning of each icon can be found [here](http://www.hulinalu.com/helpIcons). To get more information about a beach, simply click the name. 
+A summary of features for the location is provided for each beach as a list of icons. The meaning of each icon can be found [here](http://www.hulinalu.com/helpIcons). To get more information about a beach, simply click the name. The stars for each search result indicates that reliability of the data. No stars indicates there is no information for the given feature whereas three stars indicates a high level of reliability. Reliability increases when there is a significant amount of similar updates.
 
 ## Location Page
 Selecting a link will take you to a location page that provides additional information about features and conditions. The page is updated automatically with the most recent information available. Assuming updates are being provided by other people at the beach, you'll be able to see if it's crowded, if there's any space left in the parking lot, and various other bits of information that can help you decide where you want to go. Every condition has an input/display similar to the following:
