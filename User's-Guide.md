@@ -4,7 +4,7 @@ Hulinalu is easy to use and works like most search engines. From the [main page]
 ## Results Page
 After searching for something, a list of matching results will be display. Each result will look something like the following:
 
-![](/doc/images/search-result.png)
+[[/doc/images/search-result.png]]
 
 A summary of features for the location is provided for each beach as a list of icons. The meaning of each icon can be found [here](http://www.hulinalu.com/helpIcons). To get more information about a beach, simply click the name. 
 
